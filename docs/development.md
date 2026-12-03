@@ -449,6 +449,8 @@ npm run tauri:dev      # ホットリロード付き開発モード
 npm run tauri:build    # リリースビルド
 ```
 
+アプリアイコンの原画は `src-tauri/icons/icon-source.svg`。変更後は `uv run --with cairosvg --with pillow python3 scripts/gen_app_icon.py` で全サイズ（PNG/ICO/ICNS/Square*Logo）を再生成する。
+
 ### 主要コマンド
 ```bash
 npm install            # 依存関係インストール

@@ -25,6 +25,8 @@ npm run format          # Prettier format
 npm run lint:rust       # clippy check
 npm run format:rust     # rustfmt format
 cd src-tauri && cargo test  # Rust tests
+# App icon: edit src-tauri/icons/icon-source.svg, then regenerate all icons
+uv run --with cairosvg --with pillow python3 scripts/gen_app_icon.py
 ```
 
 ## Architecture
